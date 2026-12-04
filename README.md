@@ -17,11 +17,13 @@
 
 ![Cartographie des 7 916 événements météorologiques extrêmes en France](images/carte_evenements_france.png)
 
-> **Ce que ce graphique prouve :** Après nettoyage des coordonnées corrompues (`5..067`), l'ensemble des **7 916 événements** se projette proprement sur la France métropolitaine et la Corse, révélant des couloirs climatiques nets (vents côtiers/méditerranéens, axes orageux et grêle du Sud-Ouest au Nord-Est). **Conclusion :** La cartographie permet d'identifier immédiatement les zones à forte récurrence pour le dimensionnement du risque météo.
+> Après nettoyage des coordonnées corrompues (`5..067`), l'ensemble des **7 916 événements** se projette proprement sur la France métropolitaine et la Corse, révélant des couloirs climatiques nets (vents côtiers/méditerranéens, axes orageux et grêle du Sud-Ouest au Nord-Est). **Conclusion :** La cartographie permet d'identifier immédiatement les zones à forte récurrence pour le dimensionnement du risque météo.
+
+<br/>
 
 ![Tendances annuelles et répartition par phénomène météo](images/tendances_meteo_france.png)
 
-> **Ce que ce graphique prouve :** Le suivi pluriannuel met en évidence la variabilité interannuelle (pic historique en **2022** avec **1 659 événements**) et la forte asymétrie entre phénomènes. **Conclusion :** Les **vents violents (`WIND`, 66,2 %)** et la **grêle (`HAIL`, 16,8 %)** concentrent à eux seuls plus de **83 %** des incidents recensés, guidant les filtres prioritaires de l'application R Shiny.
+> Le suivi pluriannuel met en évidence la variabilité interannuelle (pic historique en **2022** avec **1 659 événements**) et la forte asymétrie entre phénomènes. **Conclusion :** Les **vents violents (`WIND`, 66,2 %)** et la **grêle (`HAIL`, 16,8 %)** concentrent à eux seuls plus de **83 %** des incidents recensés, guidant les filtres prioritaires de l'application R Shiny.
 <!-- PORTFOLIO-HIGHLIGHTS:END -->
 
 
